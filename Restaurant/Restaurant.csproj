@@ -1,0 +1,120 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Drinks\lemonade.jpg" />
+    <None Remove="Images\Drinks\tea.jpg" />
+    <None Remove="Images\FoodCategories\appetizers.jpeg" />
+    <None Remove="Images\FoodCategories\appetizers.jpg" />
+    <None Remove="Images\FoodCategories\desserts.jpg" />
+    <None Remove="Images\FoodCategories\drinks.jpg" />
+    <None Remove="Images\FoodCategories\maindishes.jpg" />
+    <None Remove="Images\FoodCategories\potatofries.jpg" />
+    <None Remove="Images\FoodCategories\rice.jpg" />
+    <None Remove="Images\FoodCategories\sidedishes.jpg" />
+    <None Remove="Images\FoodCategories\soups.jpg" />
+    <None Remove="Images\FoodItems\beefsoup.jpg" />
+    <None Remove="Images\FoodItems\bruschetta.jpg" />
+    <None Remove="Images\FoodItems\cheesecake.jpg" />
+    <None Remove="Images\FoodItems\grilledchicken.jpg" />
+    <None Remove="Images\FoodItems\hummuspita.jpg" />
+    <None Remove="Images\FoodItems\pancakes.jpg" />
+    <None Remove="Images\FoodItems\potatofries.jpg" />
+    <None Remove="Images\FoodItems\rice.jpg" />
+    <None Remove="Images\FoodItems\trout.jpg" />
+    <None Remove="Images\Menus\chickenandfries.jpg" />
+    <None Remove="Images\Menus\chickenandrice.jpg" />
+    <None Remove="Images\Menus\fishandchips.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Drinks\lemonade.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Drinks\tea.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\beefsoup.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\bruschetta.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\cheesecake.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\hummuspita.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\pancakes.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\potatofries.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\rice.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodItems\trout.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\FoodItems\grilledchicken.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\FoodCategories\appetizers.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodCategories\desserts.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodCategories\drinks.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodCategories\maindishes.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodCategories\sidedishes.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\FoodCategories\soups.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Menus\chickenandfries.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Menus\chickenandrice.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Menus\fishandchips.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.135" />
+  </ItemGroup>
+
+</Project>

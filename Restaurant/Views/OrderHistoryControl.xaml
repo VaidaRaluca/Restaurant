@@ -1,0 +1,73 @@
+﻿<UserControl x:Class="Restaurant.Views.OrderHistoryControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Restaurant.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+    </UserControl.Resources>
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Button Content="Back" Grid.Row="0" Background="MediumSeaGreen" Width="35" Height="25" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10" Command="{Binding NavigateBackCommand}" />
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Grid.Row="1">
+            <StackPanel Margin="10">
+                <ItemsControl ItemsSource="{Binding Orders}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border BorderThickness="1" BorderBrush="Gray" Padding="10" Margin="5" CornerRadius="5" Background="#f9f9f9">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="100" />
+                                        <!-- UniqueCode -->
+                                        <ColumnDefinition Width="100" />
+                                        <!-- CreatedAt -->
+                                        <ColumnDefinition Width="*" />
+                                        <!-- Items -->
+                                        <ColumnDefinition Width="100" />
+                                        <!-- TotalPrice -->
+                                        <ColumnDefinition Width="120" />
+                                        <!-- CurrentStatus -->
+                                        <ColumnDefinition Width="150" />
+                                        <ColumnDefinition Width="30" />
+                                        <!-- ExpectedDeliveryTime -->
+                                    </Grid.ColumnDefinitions>
+
+                                    <!-- Unique order code -->
+                                    <TextBlock Grid.Column="0" Text="{Binding UniqueCode}" FontWeight="Bold" FontSize="14" TextWrapping="Wrap" />
+
+                                    <!-- Order date -->
+                                    <TextBlock Grid.Column="1" Text="{Binding CreatedAt, StringFormat={}{0:yyyy-MM-dd HH:mm}}" VerticalAlignment="Center" />
+
+                                    <!-- Items list -->
+                                    <TextBlock Grid.Column="2" Text="{Binding Items}" TextWrapping="Wrap" />
+
+                                    <!-- Total price -->
+                                    <TextBlock Grid.Column="3" Text="{Binding TotalPrice, StringFormat={}{0:C}}" VerticalAlignment="Center" HorizontalAlignment="Right" FontWeight="SemiBold" />
+
+                                    <!-- Current status -->
+                                    <TextBlock Grid.Column="4" Text="{Binding CurrentStatus}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+
+                                    <!-- Expected delivery time -->
+                                    <TextBlock Grid.Column="5" Text="{Binding ExpectedDeliveryTime, StringFormat={}{0:yyyy-MM-dd HH:mm}}" VerticalAlignment="Center" HorizontalAlignment="Center" />
+
+                                    <Button Grid.Column="6" Content="X" 
+        VerticalAlignment="Center" HorizontalAlignment="Center"
+        Command="{Binding CancelOrderCommand}"
+        Visibility="{Binding CanCancel, Converter={StaticResource BoolToVis}}" />
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>
